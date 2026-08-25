@@ -1,4 +1,4 @@
-﻿[build]
+[build]
   command = "pnpm --filter @workspace/full-stack-learning-tracker run build"
   publish = "artifacts/full-stack-learning-tracker/dist/public"
 
